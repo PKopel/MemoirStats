@@ -6,6 +6,6 @@ plugins {
 buildscript {
     dependencies {
         classpath("io.github.xilinjia.krdb:gradle-plugin:3.3.7")
-        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0")
     }
 }
